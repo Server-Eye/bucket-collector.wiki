@@ -3,8 +3,8 @@
 Welcome to the bucket-collector wiki. Select the topic that piques your interest.
 
 * [home](https://github.com/Server-Eye/bucket-collector/wiki/)
-* [installation](https://github.com/Server-Eye/bucket-collector/installation)
-* [updating](https://github.com/Server-Eye/bucket-collector/updating)
+* [installation](https://github.com/Server-Eye/bucket-collector/wiki/installation)
+* [updating](https://github.com/Server-Eye/bucket-collector/wiki/updating)
 * [reactions](https://github.com/Server-Eye/bucket-collector/wiki/Reactions)
     * [autotask](https://github.com/Server-Eye/bucket-collector/wiki/autotask)
     * [tanss](https://github.com/Server-Eye/bucket-collector/wiki/tanss)
