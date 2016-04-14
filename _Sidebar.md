@@ -1,4 +1,4 @@
-* [home](URL_to_wiki)
-* [reactions](URL_to_wiki/Reactions)
-    * [autotask](URL_to_wiki/autotask)
-    * [tanss](URL_to_wiki/tanss)
+* [home](https://github.com/Server-Eye/bucket-collector/wiki/)
+* [reactions](https://github.com/Server-Eye/bucket-collector/wiki/Reactions)
+    * [autotask](https://github.com/Server-Eye/bucket-collector/wiki/autotask)
+    * [tanss](https://github.com/Server-Eye/bucket-collector/wiki/tanss)
