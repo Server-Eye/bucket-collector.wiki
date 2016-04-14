@@ -4,9 +4,11 @@ This reaction tries to create or update an autotask-ticket. Additional configura
 
 ### 1. Configuration of autotask
 
-First login into autotask and add a user-defined-field called `ServerEyeStateID` with the type `Text (single line)` to the ticket-entity. You can follow [these](https://support.netserve365.com/help/Content/AdminSetup/SiteSetup/UDFadd.htm) instructions to do so. This field is used by the bucket-collector to identify the corrsponding server-eye agent/container-state with the autotask ticket.
+First, log into autotask and add a user-defined-field called `ServerEyeStateID` with the type `Text (single line)` to the ticket-entity. You can follow [these](https://support.netserve365.com/help/Content/AdminSetup/SiteSetup/UDFadd.htm) instructions to do so. This field is used by the bucket-collector to identify the corrsponding server-eye agent/container-state with the autotask ticket.
 
 ### 2. Add configuration data
+
+All required data can be added via the ui. Click the `reaction settings`-button to open the configuration interface. Additionally, the interface opens automatically if you cahnge the generall settings.
 
 #### Username and password
 
