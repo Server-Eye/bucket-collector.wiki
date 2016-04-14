@@ -8,7 +8,7 @@ First, log into autotask and add a user-defined-field called `ServerEyeStateID` 
 
 ## 2. Add configuration data
 
-All required data can be added via the ui. Click the `reaction settings`-button to open the configuration interface. Additionally, the interface opens automatically if you cahnge the generall settings.
+All required data can be added via the ui. Click the `reaction settings`-button to open the configuration interface. Additionally, the interface opens automatically if you change the generall settings.
 
 ### Username and password
 
