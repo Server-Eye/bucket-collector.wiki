@@ -51,3 +51,30 @@ Add one or multiple recipient addresses for the generated mails. If you do not a
 ### BCC addresses
 
 Add one or multiple addresses to be set as the BCC for generated mails. This can be useful to keep track of all mails sent by the bucket-collector. If you do not add any addresses, no bcc will be set.
+
+## Customize mail-templates
+
+If you do not want to use the defaulttemplates to generate your mails you can edit these templates to fit your needs. All mailtemplates are located in `./templates/mail`. The folder `state` contains the templates used for state-messages (error- and ok-messages). The folder `hint` contains the templates used for hint-messages. Each of the two folders contains three files:
+
+* `subject.txt`
+    contains the template used to generate the subject of the mail.
+* `hint/state.txt`
+    contains the template used to generate the messagetext of the mail.
+* `hint/state.html`
+    contains the template used to generate the messagehtml of the mail.
+
+All of these templates are [handlebars](http://handlebarsjs.com/)-templates which means you can use all handlebars-template-functions. These templates are parsed with the information of the bucketmessages (examplemessages are located in `./debug/bucketmessages`).
+
+### Example
+
+You want the subject of your state-mails to be **State "agentname": "statemessage"**.
+
+Start by looking at the examplemessages in `./debug/bucketmessages`. These contain the data that is available for you to use in your templates. There you can see that "agentname" is located in `agent.name` and "statemessage" is located in `state.message`. These databindings are available in the template.
+
+To change the subject of your state-mails you need to edit the `subject.txt` located in `./templates/state/`. 
+
+You use databindings in a template to access data. These databindings have the form `{{DATABINDING}}`.
+
+Your finished template looks like this:
+
+`State {{agent.name}}: {{state.message}}`
