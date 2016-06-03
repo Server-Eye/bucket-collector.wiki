@@ -51,4 +51,8 @@ Change into the `src`-directory and use the command `./node_modules/.bin/electro
 
 ## Developing a new reaction
 
-COMING SOON
+The currently available APIs to develop new reactions can be found here:
+* [Reaction-API](https://github.com/Server-Eye/bucket-collector/wiki/Reaction-API)
+* [Config-API](https://github.com/Server-Eye/bucket-collector/wiki/Config-API)
+* [DataStore-API](https://github.com/Server-Eye/bucket-collector/wiki/DataStore-API)
+* [Settings-Scheme-API](https://github.com/Server-Eye/bucket-collector/wiki/Settings-Scheme-API)
