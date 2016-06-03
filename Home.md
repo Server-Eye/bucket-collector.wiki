@@ -10,3 +10,7 @@ Welcome to the bucket-collector wiki. Select the topic that piques your interest
     * [tanss](https://github.com/Server-Eye/bucket-collector/wiki/tanss)
     * [mail](https://github.com/Server-Eye/bucket-collector/wiki/mail)
 * [development](https://github.com/Server-Eye/bucket-collector/wiki/development)
+    * [Reaction-API](https://github.com/Server-Eye/bucket-collector/wiki/Reaction-API)
+    * [Config-API](https://github.com/Server-Eye/bucket-collector/wiki/Config-API)
+    * [DataStore-API](https://github.com/Server-Eye/bucket-collector/wiki/DataStore-API)
+    * [Settings-Scheme-API](https://github.com/Server-Eye/bucket-collector/wiki/Settings-Scheme-API)
