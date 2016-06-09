@@ -70,6 +70,5 @@ The code that does this can be found in the `/src/lib/reactiontypes/mail/debug.j
 
 With this part completed, the remaining parts are as follows: 
 
-* Selection of mails to send (only error messages or all messages?)
-* UI to input configuration-data (currently in JSON-file)
-* Building the electron-app
+* Selection of mails to send (only error messages or all messages?) (see [here](https://github.com/Server-Eye/bucket-collector/wiki/Development-Diary---Mail-Reaction-Part-3))
+* UI to input configuration-data (currently in JSON-file) (see [here](https://github.com/Server-Eye/bucket-collector/wiki/Development-Diary---Mail-Reaction-Part-4))
