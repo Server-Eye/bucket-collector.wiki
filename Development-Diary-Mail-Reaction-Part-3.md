@@ -67,6 +67,6 @@ if (settings.cases && (settings.cases.indexOf(messagetype) >= 0)) {
 ```
 If this is the case, we need to send a mail. If not, we simply resolve the function (with an ok).
 
-With this part completed, the remaining parts are as follows:
+With this part completed, there is only one part left:
 
-* UI to input configuration-data (currently in JSON-file) (see [here](https://github.com/Server-Eye/bucket-collector/wiki/Development-Diary---Mail-Reaction-Part-4))
+* UI to input configuration-data (currently in JSON-file) (see [here](https://github.com/Server-Eye/bucket-collector/wiki/Development-Diary-Mail-Reaction-Part-4))
