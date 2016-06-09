@@ -69,5 +69,4 @@ If this is the case, we need to send a mail. If not, we simply resolve the funct
 
 With this part completed, the remaining parts are as follows:
 
-* UI to input configuration-data (currently in JSON-file)
-* Building the electron-app
+* UI to input configuration-data (currently in JSON-file) (see [here](https://github.com/Server-Eye/bucket-collector/wiki/Development-Diary---Mail-Reaction-Part-4))
