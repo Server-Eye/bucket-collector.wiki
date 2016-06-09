@@ -67,7 +67,6 @@ As described above, we can use the templateDir from the [Config-API](https://git
 
 The base of the reaction is now runnable, however there are still some parts missing:
 
-* Debug-mode for templates
-* Selection of mails to send (only error messages or all messages?)
-* UI to input configuration-data (currently in JSON-file)
-* Building the electron-app
+* Debug-mode for templates (see [here](https://github.com/Server-Eye/bucket-collector/wiki/Development-Diary---Mail-Reaction-Part-2))
+* Selection of mails to send (only error messages or all messages?) (see [here](https://github.com/Server-Eye/bucket-collector/wiki/Development-Diary---Mail-Reaction-Part-3))
+* UI to input configuration-data (currently in JSON-file) (see [here](https://github.com/Server-Eye/bucket-collector/wiki/Development-Diary---Mail-Reaction-Part-4))
