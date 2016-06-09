@@ -56,3 +56,5 @@ The currently available APIs to develop new reactions can be found here:
 * [Config-API](https://github.com/Server-Eye/bucket-collector/wiki/Config-API)
 * [DataStore-API](https://github.com/Server-Eye/bucket-collector/wiki/DataStore-API)
 * [Settings-Scheme-API](https://github.com/Server-Eye/bucket-collector/wiki/Settings-Scheme-API)
+
+In addition you can read the documentation of the development of the mail-reaction [here](https://github.com/Server-Eye/bucket-collector/wiki/Development-Diary---Mail-Reaction-Part-1).
