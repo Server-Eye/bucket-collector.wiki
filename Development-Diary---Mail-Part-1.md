@@ -68,6 +68,6 @@ As described above, we can use the templateDir from the [Config-API](https://git
 The base of the reaction is now runnable, however there are still some parts missing:
 
 * Debug-mode for templates
-* Selection of mailes to send (only error messages or all messages?)
+* Selection of mails to send (only error messages or all messages?)
 * UI to input configuration-data (currently in JSON-file)
 * Building the electron-app
