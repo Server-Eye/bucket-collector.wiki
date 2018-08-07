@@ -36,9 +36,47 @@ Select in which case you want to send mails. The possible options are as follows
 
     A Private-Hint-Message is triggered if a Server-Eye user creates a new private hint for a sensor.
 
-### Mailserver, Username and Password
+### Mail Content-Type
 
-Input the address of the smtp-server which the bucket-collector should use to send mails. Additionally input the username and the password of the user you want the bucket-collector to use.
+Select which content you want to use for the generated mails.
+
+* TEXT + HTML
+    
+    Use both html and plaintext as the content. Most mail-clients will use the html and fallback to plaintext if the html can not be displayed.
+
+* HTML
+
+    Use HTML as the content of the generated mails.
+
+* TEXT
+
+    Send mails as plaintext.
+
+
+
+### Mailserver Address
+
+Input the address of the smtp-server which the bucket-collector should use to send mails.
+
+### Mailserver Port
+
+Input the port you want the bucket-collector to use to connect to the smtp-server. 
+* Use port 587 if you want to connect without initial TLS (see next option).
+* Use port 465 if you want to connect with initial TLS (see next option)
+
+### Mailserver Secure Connection
+
+Set to 'Yes' if you want to force the usage of TLS. You should use Port 465 in this case. 
+
+If set to 'No', the connection is made using plaintext first. If your SMTP server supports the STARTTLS command the connection is upgraded to use TLS afterwards.
+
+### Ignore certificates
+
+Select 'Yes' if you want the bucket-collector to ignore invalid or self-signed TLS certificates.
+
+### Mailserver Username and Password
+
+If you need to authenticate before sending mail, you need to input a username and password for the smtp-server. If you leave these options empty, no authentication will be performed.
 
 ### Sender
 
