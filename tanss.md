@@ -11,7 +11,7 @@ Insert the url you use to access your tanss into the corresponding field. Your U
 
 ## Matching Server-Eye-customers with Tanss-Api-Keys
 
-Select the Server-Eye-customer and insert the corresponding Api-Key. These keys have to be created manually in your tanss. Follow [these](https://s3-eu-west-1.amazonaws.com/uploads-eu.hipchat.com/43388/291062/5T7O0lo4NYPMK5J/FAQ_Tanssanbindung_neues_OCC.pdf) instructions to do so.
+Select the Server-Eye-customer and insert the corresponding Api-Key. These keys have to be created manually in your tanss. Follow [these](https://servereye.freshdesk.com/support/solutions/articles/14000077991-anbindung-server-eye-an-tanss-via-bucket-collector) instructions to do so.
 Hit the add-button before continuing with the next customer to add your changes to the list below. Do not forget to save  your changes.
 
 **Attention:** The bucket-collector can not create or add tickets for Server-Eye-customers without a matching Api-Key.
