@@ -1,6 +1,9 @@
 # Mail-Reaction
 
-This reaction tries to generate and send customized mails from bucket-messages. Additional configuration is required to use the mail-reaction.
+This reaction tries to generate and send customized mails from bucket-messages.
+All of this reaction's settings are saved in `reaction-data/mail.json`.
+
+Additional configuration is required to use the mail-reaction.
 
 ## Add configuration data
 
