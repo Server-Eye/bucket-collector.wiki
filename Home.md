@@ -5,6 +5,7 @@ Welcome to the bucket-collector wiki. Select the topic that piques your interest
 * [home](https://github.com/Server-Eye/bucket-collector/wiki/)
 * [installation](https://github.com/Server-Eye/bucket-collector/wiki/installation)
 * [updating](https://github.com/Server-Eye/bucket-collector/wiki/updating)
+* [important folders and files](https://github.com/Server-Eye/bucket-collector/wiki/Important-folders-and-files)
 * [reactions](https://github.com/Server-Eye/bucket-collector/wiki/Reactions)
     * [autotask](https://github.com/Server-Eye/bucket-collector/wiki/autotask)
     * [tanss](https://github.com/Server-Eye/bucket-collector/wiki/tanss)
