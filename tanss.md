@@ -2,6 +2,7 @@
 
 This reaction tries to create or update a tanss-ticket. 
 Additional data is required to use the tanss-reaction.
+All of this reaction's settings are saved in `reaction-data/tanss.json`
 
 All required data can be added via the ui. Click the reaction settings-button to open the configuration interface. Additionally, the interface opens automatically if you change the generall settings.
 
