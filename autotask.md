@@ -1,6 +1,6 @@
 # Autotask-Reaction
 
-This reaction tries to create or update an autotask-ticket. Additional configuration is required to use the autotask-reaction.
+This reaction tries to create or update an autotask-ticket. Additional configuration is required to use the autotask-reaction. All of this reaction's settings are saved in `/reaction-data/autotask.json`.
 
 ## 1. Configuration of autotask
 
